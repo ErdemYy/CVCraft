@@ -249,4 +249,4 @@ PDF ile ilgili değişikliklerde ayrıca uzun içerikli, çok sayfalı bir CV; f
 
 ## Lisans
 
-Bu proje için henüz açık kaynak lisansı tanımlanmamıştır. Kaynak kodun kullanım, dağıtım ve yeniden lisanslama hakları proje sahibine aittir.
+Bu proje [MIT lisansı](LICENSE) ile lisanslanmıştır.
